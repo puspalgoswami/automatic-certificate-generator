@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Certificate Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Enter Certificate Details</h2>
+        <label>Candidate Name: <input type="text" id="inputName" placeholder="Puspal Goswami" value="Puspal Goswami"></label><br>
+        <label>Organizing Institute: <input type="text" id="inputOrg" placeholder="Amity University" value="Amity University"></label><br>
+        <label>Event Name: <input type="text" id="inputEvent" placeholder="SIH - Internal 2025" value="SIH - Internal 2025"></label><br>
+        <label>Event Date: <input type="text" id="inputDate" placeholder="15th September 2025" value="15th September 2025"></label><br>
+        <label>Designation: <input type="text" id="inputDesignation" placeholder="HOD" value="HOD"></label><br>
+        <label>Issued Date: <input type="date" id="inputIssued" value="2025-09-24"></label><br>
+        <button onclick="updateCertificate()">Generate Certificate</button>
+    </div>
+
+    <div class="certificate" id="certificate">
+        <div class="header-content">
+            <div class="header-left">
+                <img src="images/logo.png" alt="Logo" class="logo">
+            </div>
+            <div class="header-right">
+                <div class="title" id="certType">Certificate of Participation</div>
+                <div class="org" id="orgName">Organized by Amity University</div>
+            </div>
+        </div>
+
+        <div class="content">
+            This certificate is proudly presented to <b id="candName">Puspal Goswami</b> <br>
+            for successfully participating in the <b id="eventName">SIH - Internal 2025</b> <br>
+            held on <span id="eventDate">15th September 2025</span>. <br><br>
+            We sincerely appreciate your efforts and contribution.
+        </div>
+
+        <div class="footer">
+            <div class="signature">
+                <img src="images/signature.png" alt="Signature">
+                <div id="designation">HOD</div>
+            </div>
+            <img src="images/badge.png" alt="Badge" class="badge">
+            <div class="date">
+                Date: <span id="issuedDate">24/09/2025</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

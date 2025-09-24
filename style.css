@@ -1,0 +1,116 @@
+body {
+  font-family: 'Times New Roman', serif;
+  background: #f7f7f7;
+  padding: 20px;
+}
+
+.form-container {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 2px solid #ccc;
+  width: 400px;
+}
+
+.form-container input {
+  margin: 5px 0;
+  width: 100%;
+  padding: 5px;
+}
+
+.form-container button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: #222;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+/* Certificate layout */
+.certificate {
+  width: 1000px;
+  height: 700px;
+  padding: 60px 80px;
+  margin: auto;
+  background: url("images/frame.png") no-repeat center;
+  background-size: 100% 100%;
+  box-sizing: border-box;
+  position: relative;
+}
+
+/* Header section */
+.header-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-top: 50px;   /* ⬅️ moved further up (was 60px) */
+  margin-bottom: 30px;
+}
+
+.header-left .logo {
+  position: absolute;
+  top: -10px;
+  left: 60px;
+  height: 70px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.org {
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+/* Main body */
+.content {
+  margin-top: 45px; /* ⬅️ pulled slightly up (was 50px) */
+  text-align: center;
+  line-height: 1.9;
+  font-size: 23px;
+  max-width: 750px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Footer with signature + date */
+.footer {
+  position: absolute;
+  bottom: 100px;
+  left: 120px;
+  right: 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.signature {
+  text-align: center;
+}
+
+.signature img {
+  height: 50px;
+  display: block;
+  margin: 0 auto 5px;
+}
+
+.badge {
+  position: absolute;
+  bottom: 20px; /* ⬅️ moved further down (was 80px) */
+  left: 50%;
+  transform: translateX(-50%);
+  height: 75px;
+  z-index: 1;
+}
+
+.date {
+  font-size: 18px;
+  text-align: right;
+}
